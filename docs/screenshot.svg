@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="ZA Media — Growth Engine demo preview">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<circle cx="1120" cy="40" r="190" fill="#FBE3EE"/>
+<circle cx="60" cy="650" r="150" fill="#FBE3EE"/>
+<rect x="56" y="48" width="14" height="86" rx="7" fill="#BE185D"/>
+<text x="92" y="96" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#171310">ZA Media — Growth Engine</text>
+<text x="94" y="130" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#5C5248">Enquiry-to-booking setup kit for aesthetic clinics (service playbook)</text>
+<rect x="876" y="56" width="268" height="40" rx="20" fill="#171310"/>
+<text x="1010" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#FFF8F0">Demo — synthetic data</text>
+<rect x="56" y="162" width="1088" height="436" rx="24" fill="#FFFFFF" stroke="#EADBC8" stroke-width="2"/>
+<rect x="88" y="192" width="248" height="104" rx="16" fill="#FBE3EE"/>
+<text x="212" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#BE185D">8</text>
+<text x="212" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">playbook documents</text><rect x="356" y="192" width="248" height="104" rx="16" fill="#FBE3EE"/>
+<text x="480" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#BE185D">11</text>
+<text x="480" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">EN/AR reply scripts</text><rect x="624" y="192" width="248" height="104" rx="16" fill="#FBE3EE"/>
+<text x="748" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#BE185D">7 days</text>
+<text x="748" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">setup + content plan</text><rect x="892" y="192" width="220" height="104" rx="16" fill="#FBE3EE"/>
+<text x="1002" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="#BE185D">EN + AR</text>
+<text x="1002" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4A4038">landing pages</text><text x="96" y="348" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#171310">Sample one-page audit — “Glow Example Clinic” (fictional)</text><text x="96" y="392" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">Gap 1 · First reply</text>
+<text x="560" y="392" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">Bio lists treatments, never says how to book</text>
+<text x="1104" y="392" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#BE185D">FIX</text><text x="96" y="442" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">Gap 2 · Booking path</text>
+<text x="560" y="442" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">Offer posts end without a call to action</text>
+<text x="1104" y="442" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#BE185D">FIX</text><text x="96" y="492" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#171310">Gap 3 · Follow-up</text>
+<text x="560" y="492" font-family="Arial, sans-serif" font-size="18" fill="#5C5248">Price enquiries that go quiet are not chased</text>
+<text x="1104" y="492" text-anchor="end" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#BE185D">FIX</text><rect x="96" y="522" width="212" height="38" rx="19" fill="#FBE3EE" stroke="#BE185D" stroke-width="1.5"/>
+<text x="202" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#33291F">Free audit first</text><rect x="300" y="522" width="311" height="38" rx="19" fill="#FBE3EE" stroke="#BE185D" stroke-width="1.5"/>
+<text x="455" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#33291F">No price in first message</text><rect x="580" y="522" width="300" height="38" rx="19" fill="#FBE3EE" stroke="#BE185D" stroke-width="1.5"/>
+<text x="730" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#33291F">Native auto-replies only</text><rect x="864" y="522" width="245" height="38" rx="19" fill="#FBE3EE" stroke="#BE185D" stroke-width="1.5"/>
+<text x="986" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#33291F">Human handover rule</text>
+<text x="56" y="640" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#7A6A5C">Static EN/AR landing pages verified locally (HTTP 200) · no client or prospect data published</text>
+<text x="1144" y="640" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#BE185D">Enjy Alkady · AI Operations</text>
+</svg>
